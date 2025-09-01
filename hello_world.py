@@ -1,1 +1,1 @@
-print("Git is awesome!")
+print("Mentor call")
